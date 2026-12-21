@@ -1,56 +1,52 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Yubraj Sigdel, AI engineer in Kathmandu. A strip of video frames shows a day passing over the Himalayas, with near-duplicate frames faded out.">
+</picture>
 
-# Hey, I'm Yubraj 👋
+I lead an AI team at **Veel Inc.**, building recommendation engines, video intelligence, pricing models and semantic search, and taking them from research and system design through to production.
 
-**AI Engineer · Kathmandu, Nepal**
+[LinkedIn](https://www.linkedin.com/in/yubraj-sigdel/) &nbsp;|&nbsp; [Hugging Face](https://huggingface.co/syubraj) &nbsp;|&nbsp; [Kaggle](https://www.kaggle.com/yubraj11) &nbsp;|&nbsp; [yubrajsigdel1@gmail.com](mailto:yubrajsigdel1@gmail.com)
 
-Building scalable, production-grade AI systems end to end — from research and system design to deployment.
+## Open source
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yubraj-sigdel/)
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=flat-square&logoColor=000)](https://huggingface.co/syubraj)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/yubraj11)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yubrajsigdel1@gmail.com)
+### [ffmpeg-mcp](https://github.com/yubraaj11/ffmpeg-mcp)
 
-</div>
+Edit video by asking for it. An MCP server that gives Claude, Cursor and other AI clients captions, Reels and Shorts formatting, beat-synced cuts and full video production through FFmpeg. [Read the docs](https://yubraaj11.github.io/ffmpeg-mcp/)
 
----
+```bash
+uvx ffmpeg-mcp-studio
+```
 
-Currently at **Veel Inc.** as AI Engineer & Team Lead — designing recommendation engines, video intelligence systems, pricing ML pipelines, and semantic search platforms backed by distributed architectures (Kafka, gRPC, Redis, GraphQL). I also mentor a team of engineers through applied AI development.
+### [tide](https://github.com/yubraaj11/tide)
 
-Previously completed an **AI Fellowship at Fusemachines** (end-to-end ML workflows, research paper reviews, deployment planning) and contributed to **FruitPunch AI** annotating Nepali documents for NLP training data.
+Background jobs that survive crashes, deploys and memory limits. A Hangfire-style queue for Python on arq and Redis, with retries, cron, continuations and a dashboard. [Read the docs](https://yubraaj11.github.io/tide/)
 
----
+```bash
+uv add tide-jobs
+```
 
-### What I Work With
+### [distant-frames](https://github.com/yubraaj11/distant-frames)
 
-**AI / ML** · PyTorch · TensorFlow · Transformers · Sentence Transformers · LangChain · LlamaIndex · RASA · OpenCV
+Pulls the frames that matter out of a video and skips the near-duplicates, like the faded ones in the banner above.
 
-**Languages & Frameworks** · Python · SQL · FastAPI · Flask · GraphQL
+```bash
+uv add distant-frames
+```
 
-**Infrastructure** · Kafka · Redis · gRPC · Docker · PostgreSQL
+## What I work with
 
-**Vector Search** · ChromaDB · Milvus · pgvector
+<table>
+  <tr><td><b>Models</b></td><td>PyTorch, TensorFlow, Transformers, Sentence Transformers, OpenCV</td></tr>
+  <tr><td><b>LLM apps</b></td><td>LangChain, LlamaIndex, RASA, RAG, agents, fine-tuning</td></tr>
+  <tr><td><b>Search</b></td><td>Milvus, ChromaDB, pgvector</td></tr>
+  <tr><td><b>Services</b></td><td>Python, FastAPI, Flask, GraphQL, gRPC</td></tr>
+  <tr><td><b>Data and infrastructure</b></td><td>Kafka, Redis, PostgreSQL, SQL, Docker</td></tr>
+</table>
 
----
+## Background
 
-### Domains
+- **Veel Inc.**, AI Engineer and Team Lead. I design distributed AI systems on Kafka, gRPC, Redis and GraphQL, and mentor a team of engineers.
+- **Fusemachines**, AI Fellowship. End-to-end ML workflows, research paper reviews and deployment planning.
+- **FruitPunch AI**, contributor. Annotated Nepali documents for NLP training data.
 
-`Machine Learning` `Generative AI` `RAG` `Computer Vision` `NLP` `LLM Fine-tuning` `Agentic AI` `Recommendation Systems` `Semantic Search` `MLOps` `OCR` `Video Intelligence` `Content Moderation`
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=yubraaj11&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=1f6feb&icon_color=1f6feb&text_color=c9d1d9&count_private=true" height="160"/>
-&nbsp;
-<img src="https://github-readme-streak-stats.herokuapp.com?user=yubraaj11&theme=github-dark-blue&hide_border=true&background=0D1117&ring=1f6feb&fire=1f6feb&currStreakLabel=1f6feb" height="160"/>
-
-</div>
-
----
-
-<div align="center">
-
-📬 Reach me at **yubrajsigdel1@gmail.com** · Open to collaborations, consulting, and interesting conversations about applied AI.
-
-</div>
+I'm open to collaborations, consulting and good conversations about applied AI. [Send me an email](mailto:yubrajsigdel1@gmail.com).
