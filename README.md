@@ -27,7 +27,7 @@ uv add tide-jobs
 
 ### [distant-frames](https://github.com/yubraaj11/distant-frames)
 
-Pulls the frames that matter out of a video and skips the near-duplicates, like the faded ones in the banner above.
+Pulls the frames that matter out of a video and skips the near-duplicates, like the faded ones in the banner above. [Read the docs](https://yubraaj11.github.io/distant-frames/)
 
 ```bash
 uv add distant-frames
