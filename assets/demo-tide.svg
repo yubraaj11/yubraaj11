@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" role="img" aria-label="A background job fails four times, waits longer after each try, then succeeds" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<style>
+@keyframes w0{0%,0%{transform:scaleX(0)}13%,95%{transform:none}98%,100%{transform:scaleX(0)}}@keyframes f0{0%,0%{opacity:0}2%,95%{opacity:1}98%,100%{opacity:0}}
+@keyframes w1{0%,15%{transform:scaleX(0)}28%,95%{transform:none}98%,100%{transform:scaleX(0)}}@keyframes f1{0%,15%{opacity:0}17%,95%{opacity:1}98%,100%{opacity:0}}
+@keyframes w2{0%,30%{transform:scaleX(0)}43%,95%{transform:none}98%,100%{transform:scaleX(0)}}@keyframes f2{0%,30%{opacity:0}32%,95%{opacity:1}98%,100%{opacity:0}}
+@keyframes w3{0%,45%{transform:scaleX(0)}58%,95%{transform:none}98%,100%{transform:scaleX(0)}}@keyframes f3{0%,45%{opacity:0}47%,95%{opacity:1}98%,100%{opacity:0}}
+@keyframes ok{0%,62%{opacity:0}65%,95%{opacity:1}98%,100%{opacity:0}}
+@keyframes run{0%,62%{opacity:1}65%,95%{opacity:0}98%,100%{opacity:1}}
+.w{transform-origin:190px 0}.ok{animation:ok 10s infinite}.run{animation:run 10s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.run{opacity:0}}
+</style>
+<rect width="860" height="300" rx="14" fill="#0B3B4F"/>
+<text x="32" y="53" font-size="24" font-weight="700" fill="#fff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">send_email(42)</text>
+<g class="run"><rect x="690" y="27" width="138" height="38" rx="19" fill="#F3B562"/><text x="759" y="52" font-size="18" font-weight="700" text-anchor="middle" fill="#0B2B3A">retrying</text></g>
+<g class="ok"><rect x="690" y="27" width="138" height="38" rx="19" fill="#8FE3B4"/><text x="759" y="52" font-size="18" font-weight="700" text-anchor="middle" fill="#0B2B3A">succeeded</text></g>
+<path stroke="#fff" stroke-opacity=".18" d="M32 82H828"/>
+<g style="animation:f0 10s infinite" fill="#CFE8EE"><text x="32" y="119" font-size="19">Attempt 1 fails</text><text x="266" y="119" font-size="18">waits 1–2 s</text></g><rect class="w" style="animation:w0 10s infinite" x="190" y="104" width="60" height="16" rx="5" fill="#9FE8E2"/>
+<g style="animation:f1 10s infinite" fill="#CFE8EE"><text x="32" y="157" font-size="19">Attempt 2 fails</text><text x="326" y="157" font-size="18">waits 2–4 s</text></g><rect class="w" style="animation:w1 10s infinite" x="190" y="142" width="120" height="16" rx="5" fill="#C9D9B8"/>
+<g style="animation:f2 10s infinite" fill="#CFE8EE"><text x="32" y="195" font-size="19">Attempt 3 fails</text><text x="426" y="195" font-size="18">waits 4–8 s</text></g><rect class="w" style="animation:w2 10s infinite" x="190" y="180" width="220" height="16" rx="5" fill="#F0B98C"/>
+<g style="animation:f3 10s infinite" fill="#CFE8EE"><text x="32" y="233" font-size="19">Attempt 4 fails</text><text x="606" y="233" font-size="18">waits 8–16 s</text></g><rect class="w" style="animation:w3 10s infinite" x="190" y="218" width="400" height="16" rx="5" fill="#FF9470"/>
+<g class="ok" font-size="19" font-weight="700" fill="#8FE3B4"><text x="32" y="271">Attempt 5</text><text x="190" y="271">email sent, nothing lost</text></g>
+</svg>
