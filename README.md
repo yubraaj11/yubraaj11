@@ -3,9 +3,9 @@
   <img src="assets/banner-light.svg" width="100%" alt="Yubraj Sigdel, AI engineer in Kathmandu. A strip of video frames shows a day passing over the Himalayas, with near-duplicate frames faded out.">
 </picture>
 
-I lead an AI team at **Veel Inc.**, building recommendation engines, video intelligence, pricing models and semantic search, and taking them from research and system design through to production.
+I'm a Senior AI/ML Engineer and Team Lead at **Veel Inc.**, building recommendation engines, video intelligence, pricing models and semantic search, and taking them from research and system design through to production.
 
-[LinkedIn](https://www.linkedin.com/in/yubraj-sigdel/) &nbsp;|&nbsp; [Hugging Face](https://huggingface.co/syubraj) &nbsp;|&nbsp; [Kaggle](https://www.kaggle.com/yubraj11) &nbsp;|&nbsp; [yubrajsigdel1@gmail.com](mailto:yubrajsigdel1@gmail.com)
+**[yubrajsigdel.com.np](https://yubrajsigdel.com.np)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/yubraj-sigdel/) &nbsp;|&nbsp; [Hugging Face](https://huggingface.co/syubraj) &nbsp;|&nbsp; [Kaggle](https://www.kaggle.com/yubraj11) &nbsp;|&nbsp; [yubrajsigdel1@gmail.com](mailto:yubrajsigdel1@gmail.com)
 
 ## Open source
 
@@ -33,6 +33,12 @@ Pulls the frames that matter out of a video and skips the near-duplicates, like 
 uv add distant-frames
 ```
 
+## Nepali NLP
+
+- **[Sentence similarity](https://yubrajsigdel.com.np/projects/nepali-sentence-similarity/)**. Embeddings that place Nepali sentences with the same meaning close together. [Model](https://huggingface.co/syubraj/sentence_similarity_nepali_v2)
+- **[Handwritten OCR](https://github.com/yubraaj11/handwritten-document-conversion)**. Reads handwritten Devanagari at about a 9% character error rate. [How it works](https://yubrajsigdel.com.np/blog/post.html?slug=handwritten-devanagari-ocr)
+- **[Transliteration](https://huggingface.co/syubraj/romaneng2nep_v3)**. Turns romanized Nepali into Devanagari: namaste → नमस्ते
+
 ## What I work with
 
 <table>
@@ -45,7 +51,8 @@ uv add distant-frames
 
 ## Background
 
-- **Veel Inc.**, AI Engineer and Team Lead. I design distributed AI systems on Kafka, gRPC, Redis and GraphQL, and mentor a team of engineers.
+- **Veel Inc.**, Senior AI/ML Engineer and Team Lead. I design distributed AI systems on Kafka, gRPC, Redis and GraphQL, and mentor a team of engineers.
+- **Vertex Special Technology**, Junior AI Engineer. RAG-based test generation that cut test execution time by about 40%.
 - **Fusemachines**, AI Fellowship. End-to-end ML workflows, research paper reviews and deployment planning.
 - **FruitPunch AI**, contributor. Annotated Nepali documents for NLP training data.
 
