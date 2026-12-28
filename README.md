@@ -9,6 +9,8 @@ I lead the AI team at **Veel Inc.** as a Senior AI/ML Engineer. We build recomme
 
 **[yubrajsigdel.com.np](https://yubrajsigdel.com.np)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/yubraj-sigdel/) &nbsp;|&nbsp; [Hugging Face](https://huggingface.co/syubraj) &nbsp;|&nbsp; [Kaggle](https://www.kaggle.com/yubraj11) &nbsp;|&nbsp; [yubrajsigdel1@gmail.com](mailto:yubrajsigdel1@gmail.com)
 
+![Profile views](https://komarev.com/ghpvc/?username=yubraaj11&label=Profile%20views&color=477A67&style=flat)
+
 ## Open source
 
 ### [ffmpeg-mcp](https://github.com/yubraaj11/ffmpeg-mcp)
