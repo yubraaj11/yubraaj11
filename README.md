@@ -20,8 +20,8 @@ I lead the AI team at **Veel Inc.**, where we take recommendation engines, video
 ### Projects
 
 - **[distant-frames](https://github.com/yubraaj11/distant-frames)**: keeps the video frames that matter, skips the rest. [![downloads](https://img.shields.io/pepy/dt/distant-frames?label=downloads&color=555&style=flat-square)](https://pypi.org/project/distant-frames/)
-- **[ffmpeg-mcp](https://github.com/yubraaj11/ffmpeg-mcp)**: edit video by asking for it, from any MCP client. [![downloads](https://img.shields.io/pepy/dt/ffmpeg-mcp-studio?label=downloads&color=555&style=flat-square)](https://pypi.org/project/ffmpeg-mcp-studio/)
-- **[tide](https://github.com/yubraaj11/tide)**: Python background jobs that survive crashes and deploys. [![downloads](https://img.shields.io/pepy/dt/tide-jobs?label=downloads&color=555&style=flat-square)](https://pypi.org/project/tide-jobs/)
+- **[ffmpeg-mcp-studio](https://github.com/yubraaj11/ffmpeg-mcp-studio)**: edit video by asking for it, from any MCP client. [![downloads](https://img.shields.io/pepy/dt/ffmpeg-mcp-studio?label=downloads&color=555&style=flat-square)](https://pypi.org/project/ffmpeg-mcp-studio/)
+- **[tide-jobs](https://github.com/yubraaj11/tide-jobs)**: Python background jobs that survive crashes and deploys. [![downloads](https://img.shields.io/pepy/dt/tide-jobs?label=downloads&color=555&style=flat-square)](https://pypi.org/project/tide-jobs/)
 - **[Nepali models](https://huggingface.co/syubraj)**: [sentence similarity](https://yubrajsigdel.com.np/projects/nepali-sentence-similarity/), [transliteration](https://huggingface.co/syubraj/romaneng2nep_v3) and [handwritten OCR](https://yubrajsigdel.com.np/blog/post.html?slug=handwritten-devanagari-ocr).
 
 ### Experience
